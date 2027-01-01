@@ -1,0 +1,1 @@
+Hi everyone! I'm yagnya. I work as a Devops & Site Reliability Engineer mostly managing Kubernetes clusters. I actually just had my first PR (#27948) merged into meshery/meshery today, and I'm looking forward to picking up more CI/CD and DevOps issues and learning more from the community.
